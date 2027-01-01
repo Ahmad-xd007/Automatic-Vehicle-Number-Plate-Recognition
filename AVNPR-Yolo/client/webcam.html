@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .frame{
+            width: 500px;
+        }
+    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.7.2/socket.io.js"></script>
+   
+</head>
+<body>
+    <div>
+        <img id="webcam" src="http://127.0.0.1:5000/webcam" alt="" class="frame">
+        <button onclick="closeCam()">Close Webcam</button>
+    </div>
+
+    <script src="webcam.js"></script>
+</body>
+</html>

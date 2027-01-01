@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .frame {
+            width: 500px;
+        }
+    </style>
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+    <!-- Nav bar -->
+    <div class="navbar">
+        <div class="navbar-icon">
+            <!-- You can replace this with your preferred icon, e.g., using Font Awesome or an SVG -->
+            <a href="index.html"><img src="static/home.svg" alt="" srcset=""></a>
+        </div>
+        <div class="navbar-text">
+            <strong> License Plate Detection</strong>
+        </div>
+        <div><!-- Empty space on the right --></div>
+    </div>
+
+    <div class="container">
+        <div class="btn-container">
+            <div class="btn" onclick="upload_picture()">
+                <img src="static/upload.png" alt="" class="icon">
+                <div class="desc-text">
+                    Upload Image to Detect
+                </div>
+                <hr class="hr2" />
+                <div class="btn-title">
+                    Upload
+                </div>
+            </div>
+            <a href="webcam.html">
+                <div class="btn">
+                    <img src="static/webcam.png" alt="" class="icon">
+                    <div class="desc-text">
+                        Detect Plate using Webcam
+                    </div>
+                    <hr class="hr2" />
+                    <div class="btn-title">
+                        Webcam
+                    </div>
+                </div>
+            </a>
+
+        </div>
+        <div class="overlay" id="overlay"></div>
+
+        <!-- Dialog box -->
+        <div class="dialog-box" id="dialog-box">
+            <span class="close-button" id="close-button">&times;</span>
+            <h2>Results</h2>
+            <img id="processed-img" src="" alt="">
+        </div>
+
+    </div>
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.7.2/socket.io.js"></script>
+    <script src="index.js"></script>
+
+    </script>
+</body>
+
+</html>
